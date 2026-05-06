@@ -1,0 +1,8 @@
+{
+  "serviceName": "aqie-maps-prototype",
+  "plugins": {
+    "govuk-frontend": {
+      "rebrand": true
+    }
+  }
+}
